@@ -41,3 +41,9 @@ footer {
 
 
 /*** Add any styles your library needs below this line ***/
+
+/* Animate.css customization */
+#hero-title {
+  --animate-duration: 1.5s;
+}
+

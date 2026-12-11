@@ -10,6 +10,12 @@
 
   <!-- Add your libraries' stylesheet links here -->
 
+<Library 1: Animate.css>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<!-- Library 2: Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,7 +26,9 @@
       <p class="eyebrow mb-2">Fridays, June to September</p>
 
       <h1 class="display-4 fw-bold mb-3">
-        <span id="hero-title">Lakeside Night Market</span>
+        <span id="hero-title" class="animate__animated animate__fadeInDown">
+  Lakeside Night Market
+</span>
       </h1>
 
       <p class="lead mb-4">Local food, makers and music on the waterfront, 6 pm to midnight.</p>
@@ -39,7 +47,8 @@
           <div class="col-md-4">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
-                <h3 class="h5">Street food</h3>
+                <i class="fa-solid fa-utensils fa-2x mb-3" aria-hidden="true"></i>
+                  <h3 class="h5">Street food</h3>
                 <p class="mb-0">Over 30 vendors serving dumplings, tacos, bannock, gelato and more.</p>
               </div>
             </article>
@@ -47,7 +56,8 @@
           <div class="col-md-4">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
-                <h3 class="h5">Local makers</h3>
+                <i class="fa-solid fa-palette fa-2x mb-3" aria-hidden="true"></i>
+                  <h3 class="h5">Local makers</h3>
                 <p class="mb-0">Prints, ceramics, candles and clothing from artists across the region.</p>
               </div>
             </article>
@@ -55,7 +65,8 @@
           <div class="col-md-4">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
-                <h3 class="h5">Live music</h3>
+                <i class="fa-solid fa-music fa-2x mb-3" aria-hidden="true"></i>
+                  <h3 class="h5">Live music</h3>
                 <p class="mb-0">Two stages with local bands and DJs from 7 pm until close.</p>
               </div>
             </article>
